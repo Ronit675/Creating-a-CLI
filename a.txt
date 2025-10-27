@@ -1,0 +1,13 @@
+Syntax to write in a file is 'echo <content in apostrope> > filename
+to create an empty file touch filename.txt
+
+-> No need to push node modules in github because package.json have all the directories that needs to be installed.
+directories automatically gets installed while calling npm i.
+
+-> Package-lock.json is used to lock the exact versions of all project dependencies, ensuring reproducible builds and consistent installs across all developer machines and environments
+
+-> ^ in versions is used to automatically install the higher version of directory available when npm i is called.
+
+-> scripts can be added by the user too to pass a comand in the command line in package.json for eg. "start": "node index.js" in this just run npm start.
+
+-> We can use alias for complex commands which acts as shortcuts for commands
